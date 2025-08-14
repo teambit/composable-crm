@@ -1,0 +1,50 @@
+.metricCard {
+  padding: var(--spacing-medium);
+  border-radius: var(--borders-radius-medium);
+  background-color: var(--colors-surface-primary);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: var(--typography-sizes-body-medium);
+  color: var(--colors-text-secondary);
+  margin: 0 0 var(--spacing-small) 0;
+  font-weight: var(--typography-font-weight-medium);
+}
+
+.value {
+  font-size: var(--typography-sizes-heading-h2);
+  font-weight: var(--typography-font-weight-bold);
+  color: var(--colors-text-emphasis);
+  margin-bottom: var(--spacing-small);
+}
+
+.change {
+  display: flex;
+  align-items: center;
+  font-size: var(--typography-sizes-body-small);
+  font-weight: var(--typography-font-weight-medium);
+}
+
+.trendIcon {
+  margin-right: var(--spacing-xxs);
+}
+
+.up {
+  color: var(--colors-status-positive-default);
+}
+
+.down {
+  color: var(--colors-status-negative-default);
+}
+
+.neutral {
+  color: var(--colors-status-neutral-default);
+}
+
+.period {
+  color: var(--colors-text-secondary);
+  margin-left: var(--spacing-xxs);
+}

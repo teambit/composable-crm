@@ -1,0 +1,34 @@
+---
+description: A marketing page component for displaying campaign performance metrics and tools for email marketing.
+labels: ['marketing', 'page', 'crm']
+---
+
+## Dashboard View
+
+The default view provides an overview of marketing performance with key metrics and recent campaigns.
+
+```jsx
+<Marketing />
+```
+## Campaigns Tab
+Displays a list of email campaigns with their status, metrics, and actions.
+```jsx
+<Marketing activeTab="campaigns" />
+```
+## Custom Campaigns Data
+You can pass custom campaign data to the component to display specific campaigns.
+```jsx
+const customCampaignsData = [
+  {
+    id: 'custom-1',
+    name: 'End of Year Mega Sale',
+    status: 'Active',
+    emailsSent: 25000,
+    openRate: 40.1,
+    clickRate: 22.5,
+    conversionRate: 6.8,
+    createdAt: '2023-12-01T09:00:00Z',
+    sentAt: '2023-12-05T10:00:00Z',
+  },
+];
+<Marketing campaigns={customCampaignsData} activeTab="campaigns" />

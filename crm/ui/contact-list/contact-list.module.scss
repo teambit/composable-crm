@@ -1,0 +1,100 @@
+.container {
+  width: 100%;
+  padding: var(--spacing-default);
+  box-sizing: border-box;
+}
+
+.title {
+  margin-bottom: var(--spacing-medium);
+  color: var(--colors-text-emphasis);
+}
+
+.contactsContainer {
+  width: 100%;
+}
+
+.contactCard {
+  width: 100%;
+  transition: transform var(--interactions-transitions-duration-fast) var(--interactions-transitions-easing-easeOut),
+              box-shadow var(--interactions-transitions-duration-fast) var(--interactions-transitions-easing-easeOut);
+  
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--effects-shadows-small);
+  }
+}
+
+.gridCard {
+  flex: 0 1 calc(33.333% - var(--spacing-default));
+  min-width: 280px;
+}
+
+.contactInfo {
+  padding: var(--spacing-small);
+}
+
+.contactName {
+  color: var(--colors-text-emphasis);
+  margin-bottom: var(--spacing-xs);
+}
+
+.contactDetails {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-small);
+}
+
+.detailItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.detailIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+  margin-top: var(--spacing-small);
+}
+
+.tag {
+  background-color: var(--colors-surface-tertiary);
+  color: var(--colors-text-secondary);
+  padding: 2px var(--spacing-xs);
+  border-radius: var(--borders-radius-small);
+  font-size: var(--typography-sizes-caption-default);
+  font-weight: var(--typography-font-weight-medium);
+}
+
+.emptyState {
+  width: 100%;
+  padding: var(--spacing-large);
+  text-align: center;
+  color: var(--colors-text-muted);
+  background-color: var(--colors-surface-secondary);
+  border-radius: var(--borders-radius-medium);
+}
+
+@media (max-width: 1024px) {
+  .gridCard {
+    flex: 0 1 calc(50% - var(--spacing-default));
+  }
+}
+
+@media (max-width: 480px) {
+  .gridCard {
+    flex: 0 1 100%;
+  }
+  
+  .container {
+    padding: var(--spacing-small);
+  }
+}

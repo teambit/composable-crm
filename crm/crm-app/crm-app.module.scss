@@ -1,0 +1,19 @@
+.crmApp {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--colors-surface-background);
+}
+
+.loadingContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+  width: 100%;
+}
+
+/* Responsive styles for .crmApp might be needed if AppLayout doesn't handle them, */
+/* but original responsive styles were for the custom navigation which is removed. */
+/* If AppLayout is responsive, these might not be needed here. */
+/* For now, assume AppLayout handles its own responsiveness. */

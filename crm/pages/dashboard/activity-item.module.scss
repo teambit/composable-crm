@@ -1,0 +1,90 @@
+.activityItem {
+  display: flex;
+  padding: var(--spacing-small);
+  border-bottom: 1px solid var(--colors-divider);
+  
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.icon {
+  margin-right: var(--spacing-small);
+  display: flex;
+  align-items: center;
+}
+
+.iconBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--borders-radius-circle);
+  font-size: var(--typography-sizes-body-small);
+}
+
+.note {
+  background-color: var(--colors-status-info-subtle);
+}
+
+.call {
+  background-color: var(--colors-status-neutral-subtle);
+}
+
+.email {
+  background-color: var(--colors-status-info-subtle);
+}
+
+.task {
+  background-color: var(--colors-status-positive-subtle);
+}
+
+.deal {
+  background-color: var(--colors-status-positive-subtle);
+}
+
+.meeting {
+  background-color: var(--colors-status-warning-subtle);
+}
+
+.avatar {
+  margin-right: var(--spacing-small);
+  display: flex;
+  align-items: flex-start;
+}
+
+.avatarImg {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--borders-radius-circle);
+  object-fit: cover;
+}
+
+.content {
+  flex: 1;
+}
+
+.header {
+  margin-bottom: var(--spacing-xs);
+}
+
+.user {
+  font-weight: var(--typography-font-weight-medium);
+  color: var(--colors-text-emphasis);
+}
+
+.target {
+  color: var(--colors-text-secondary);
+}
+
+.message {
+  margin-bottom: var(--spacing-xs);
+  font-size: var(--typography-sizes-body-default);
+  color: var(--colors-text-primary);
+}
+
+.time {
+  font-size: var(--typography-sizes-caption-default);
+  color: var(--colors-text-secondary);
+}

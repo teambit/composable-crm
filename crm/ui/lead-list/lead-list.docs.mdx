@@ -1,0 +1,86 @@
+---
+description: A component for displaying a list of leads with details like name, company, and status in a card format.
+labels: ['lead', 'list', 'card', 'crm']
+---
+
+## Usage
+
+The `LeadList` component is designed to present lead data in a clear and organized manner. It supports various states, including loading, empty, and error states.
+
+## Examples
+
+### Populated Lead List
+
+This example showcases a `LeadList` with multiple lead entries. Each lead card displays essential information such as name, company, status, and deal value.
+
+```jsx
+<LeadList
+  title="Key Account Leads"
+  subtitle="Priority leads requiring immediate attention. Click a card to see details."
+  leads={[
+    {
+      id: 'pop-001',
+      name: 'Eleanor Vance',
+      email: 'eleanor.vance@company.co',
+      company: 'Synergy Dynamics',
+      position: 'Sales Director',
+      status: 'qualified',
+      createdAt: '2023-10-15T09:30:00Z',
+      lastContactedAt: '2023-11-20T14:00:00Z',
+      dealValue: 95000,
+      avatarUrl: 'https://via.placeholder.com/40/FFC107/000000?Text=EV',
+      source: 'Networking Event',
+      tags: ['b2b', 'high-potential', 'follow-up-soon'],
+      notes: 'Met at the annual tech summit. Very interested in our new platform.',
+    },
+    {
+      id: 'pop-002',
+      name: 'Marcus Chen',
+      email: 'm.chen@corpmail.io',
+      company: 'Innovate Hub',
+      position: 'Product Manager',
+      status: 'proposal',
+      createdAt: '2023-09-01T11:15:00Z',
+      lastContactedAt: '2023-11-18T10:00:00Z',
+      dealValue: 60000,
+      source: 'LinkedIn Outreach',
+      tags: ['saas', 'mid-market'],
+      phone: '(555) 234-5678',
+    },
+  ]}
+  onLeadClick={(leadId) => {
+    console.log(`Lead card clicked: ${leadId}`);
+    alert(`Lead card clicked: ${leadId}. Check console for more info.`);
+  }}
+/>
+```
+### Loading State
+Demonstrates the `LeadList` in a loading state, which is useful when fetching data asynchronously.
+```jsx
+<LeadList 
+  title="Fetching Latest Leads" 
+  subtitle="Please stand by while we retrieve the most current lead information." 
+  loading 
+/>
+```
+### Empty and Error States
+This example shows how the `LeadList` handles empty and error states gracefully, providing informative messages to the user.
+```jsx
+<div>
+  <div>
+    <h3>Empty State Example:</h3>
+    <LeadList
+      title="No New Leads Today"
+      subtitle="Check back later or try adjusting your filters."
+      leads={[]}
+    />
+  </div>
+  <div>
+    <h3>Error State Example:</h3>
+    <LeadList
+      title="Problem Retrieving Leads"
+      subtitle="We encountered an issue while trying to fetch the lead data."
+      error="Failed to connect to the lead service. Please check your internet connection or contact support if the problem persists."
+    />
+  </div>
+</div>

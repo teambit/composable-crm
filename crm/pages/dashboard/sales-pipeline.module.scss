@@ -1,0 +1,90 @@
+.pipelineContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: var(--spacing-medium);
+}
+
+.funnel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-medium) 0;
+}
+
+.funnelStage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  border-radius: var(--borders-radius-small);
+  max-width: 100%;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  
+  &:hover {
+    transform: scale(1.02);
+    box-shadow: var(--effects-shadows-small);
+  }
+}
+
+.stageLabel {
+  color: var(--colors-text-inverse) !important;
+  font-weight: var(--typography-font-weight-medium);
+  font-size: var(--typography-sizes-caption-default);
+  display: flex;
+  justify-content: space-between;
+  width: 70%;
+}
+
+.stageDetails {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-small);
+  margin-top: var(--spacing-small);
+}
+
+.stageDetail {
+  display: flex;
+  align-items: center;
+  padding: var(--spacing-xs) 0;
+}
+
+.stageColorIndicator {
+  width: 12px;
+  height: 12px;
+  border-radius: var(--borders-radius-small);
+  margin-right: var(--spacing-small);
+}
+
+.stageInfo {
+  flex: 1;
+}
+
+.stageName {
+  font-size: var(--typography-sizes-body-small);
+  color: var(--colors-text-primary);
+}
+
+.stageValue {
+  font-size: var(--typography-sizes-caption-default);
+  color: var(--colors-text-secondary);
+}
+
+.stageCount {
+  font-weight: var(--typography-font-weight-medium);
+  font-size: var(--typography-sizes-body-small);
+  color: var(--colors-text-emphasis);
+}
+
+@media screen and (max-width: 768px) {
+  .funnelStage {
+    height: 30px;
+  }
+  
+  .stageLabel {
+    font-size: 10px;
+  }
+}

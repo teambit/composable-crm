@@ -1,0 +1,610 @@
+.marketingPage {
+  width: 100%;
+  color: var(--colors-text-primary);
+}
+
+// Common section styling
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-large);
+}
+
+.sectionDescription {
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-sizes-body-medium);
+  margin-top: var(--spacing-xs);
+}
+
+.sectionSubheader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-medium);
+}
+
+// Dashboard Section
+.dashboardSection {
+  padding: var(--spacing-medium) 0;
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-medium);
+  margin-bottom: var(--spacing-large);
+}
+
+.metricCard {
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-medium);
+  padding: var(--spacing-medium);
+  box-shadow: var(--effects-shadows-small);
+}
+
+.metricHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xs);
+}
+
+.metricTitle {
+  font-weight: var(--typography-font-weight-medium);
+  color: var(--colors-text-secondary);
+}
+
+.metricChange {
+  font-size: var(--typography-sizes-body-small);
+  font-weight: var(--typography-font-weight-medium);
+  padding: var(--spacing-xxs) var(--spacing-xs);
+  border-radius: var(--borders-radius-small);
+}
+
+.positive {
+  color: var(--colors-status-positive-default);
+  background-color: var(--colors-status-positive-subtle);
+}
+
+.negative {
+  color: var(--colors-status-negative-default);
+  background-color: var(--colors-status-negative-subtle);
+}
+
+.metricValue {
+  font-size: var(--typography-sizes-heading-h3);
+  font-weight: var(--typography-font-weight-bold);
+  margin: var(--spacing-xs) 0;
+}
+
+.metricDescription {
+  font-size: var(--typography-sizes-body-small);
+  color: var(--colors-text-secondary);
+}
+
+.recentCampaigns {
+  margin-bottom: var(--spacing-large);
+}
+
+.campaignsList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-medium);
+}
+
+.campaignCard {
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-medium);
+  padding: var(--spacing-medium);
+  box-shadow: var(--effects-shadows-small);
+}
+
+.campaignInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--spacing-medium);
+}
+
+.campaignName {
+  font-size: var(--typography-sizes-body-large);
+  font-weight: var(--typography-font-weight-medium);
+  margin: 0;
+}
+
+.campaignStatus {
+  font-size: var(--typography-sizes-body-small);
+  font-weight: var(--typography-font-weight-medium);
+  padding: var(--spacing-xxs) var(--spacing-xs);
+  border-radius: var(--borders-radius-small);
+}
+
+.active {
+  color: var(--colors-status-positive-default);
+  background-color: var(--colors-status-positive-subtle);
+}
+
+.completed {
+  color: var(--colors-status-info-default);
+  background-color: var(--colors-status-info-subtle);
+}
+
+.draft {
+  color: var(--colors-status-neutral-default);
+  background-color: var(--colors-status-neutral-subtle);
+}
+
+.scheduled {
+  color: var(--colors-status-warning-default);
+  background-color: var(--colors-status-warning-subtle);
+}
+
+.campaignMetrics {
+  display: flex;
+  justify-content: space-between;
+}
+
+.campaignMetric {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.metricLabel {
+  font-size: var(--typography-sizes-caption-small);
+  color: var(--colors-text-secondary);
+  margin-bottom: var(--spacing-xxs);
+}
+
+.metricNumber {
+  font-size: var(--typography-sizes-body-medium);
+  font-weight: var(--typography-font-weight-semi-bold);
+}
+
+.quickActions {
+  margin-top: var(--spacing-large);
+}
+
+.actionButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-small);
+  margin-top: var(--spacing-small);
+}
+
+.actionButton {
+  padding: var(--spacing-small) var(--spacing-medium);
+  border-radius: var(--borders-radius-small);
+  font-weight: var(--typography-font-weight-medium);
+  font-size: var(--typography-sizes-body-default);
+  cursor: pointer;
+}
+
+.primary {
+  background-color: var(--colors-action-primary-default);
+  color: var(--colors-text-on-action);
+  border: none;
+
+  &:hover {
+    background-color: var(--colors-action-primary-hover);
+  }
+  &:active {
+    background-color: var(--colors-action-primary-active);
+  }
+}
+
+.viewAllButton,
+.exportButton,
+.createListButton,
+.createSegmentButton {
+  padding: var(--spacing-small) var(--spacing-medium);
+  border-radius: var(--borders-radius-small);
+  font-weight: var(--typography-font-weight-medium);
+  font-size: var(--typography-sizes-body-default);
+  cursor: pointer;
+  background-color: var(--colors-action-secondary-default);
+  color: var(--colors-text-primary);
+  border: 1px solid var(--colors-border-neutral);
+
+  &:hover {
+    background-color: var(--colors-action-secondary-hover);
+  }
+}
+
+
+// Campaigns Section Specifics
+.campaignsSection {
+  padding: var(--spacing-medium) 0;
+}
+
+.campaignsFilter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-medium);
+  padding: var(--spacing-small);
+  background-color: var(--colors-surface-secondary);
+  border-radius: var(--borders-radius-medium);
+}
+
+.filterOptions {
+  display: flex;
+  gap: var(--spacing-small);
+
+  .filterButton {
+    padding: var(--spacing-xs) var(--spacing-medium);
+    border-radius: var(--borders-radius-small);
+    background-color: transparent;
+    border: 1px solid var(--colors-border-neutral);
+    cursor: pointer;
+    font-size: var(--typography-sizes-body-small);
+
+    &.active {
+      background-color: var(--colors-action-primary-default);
+      color: var(--colors-text-on-action);
+      border-color: var(--colors-action-primary-default);
+    }
+    &:hover:not(.active) {
+      background-color: var(--colors-surface-hover);
+    }
+  }
+}
+
+.searchWrapper {
+  .searchInput {
+    padding: var(--spacing-xs) var(--spacing-small);
+    border-radius: var(--borders-radius-small);
+    border: 1px solid var(--colors-border-neutral);
+    min-width: 250px;
+  }
+}
+
+.campaignsTable,
+.listTable,
+.comparisonTable {
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-medium);
+  box-shadow: var(--effects-shadows-small);
+  overflow: hidden; // For rounded corners on table content
+}
+
+.tableHeader {
+  display: grid;
+  // Adjust column count based on actual table columns in marketing.tsx
+  // For .campaignsTable (8 columns)
+  grid-template-columns: 2fr repeat(6, 1fr) 0.8fr; 
+  padding: var(--spacing-medium);
+  background-color: var(--colors-surface-secondary);
+  font-weight: var(--typography-font-weight-medium);
+  border-bottom: 1px solid var(--colors-border-neutral);
+}
+
+.listTable .tableHeader {
+  // For .listTable (5 columns)
+  grid-template-columns: 2fr 1fr 1fr 1fr 0.8fr; 
+}
+.comparisonTable .tableHeader {
+  // For .comparisonTable (7 columns)
+  grid-template-columns: 2fr repeat(6, 1fr);
+}
+
+
+.tableHeaderCell {
+  font-size: var(--typography-sizes-body-small);
+  color: var(--colors-text-secondary);
+  text-align: left;
+}
+
+.tableRow {
+  display: grid;
+  // Match grid-template-columns with .tableHeader
+  grid-template-columns: 2fr repeat(6, 1fr) 0.8fr; // For .campaignsTable
+  padding: var(--spacing-medium);
+  border-bottom: 1px solid var(--colors-border-subtle);
+  align-items: center;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.listTable .tableRow {
+  grid-template-columns: 2fr 1fr 1fr 1fr 0.8fr; // For .listTable
+}
+.comparisonTable .tableRow {
+  grid-template-columns: 2fr repeat(6, 1fr); // For .comparisonTable
+}
+
+
+.tableCell {
+  font-size: var(--typography-sizes-body-default);
+  text-align: left;
+  word-break: break-word;
+
+  .actionButtons {
+    margin-top: 0;
+    justify-content: flex-start;
+    gap: var(--spacing-xs);
+  }
+}
+
+.statusBadge {
+  padding: var(--spacing-xxs) var(--spacing-xs);
+  border-radius: var(--borders-radius-small);
+  font-size: var(--typography-sizes-body-small);
+  font-weight: var(--typography-font-weight-medium);
+  text-transform: capitalize;
+}
+
+.iconButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: var(--typography-sizes-body-large); // For emoji icons
+  padding: var(--spacing-xxs);
+  color: var(--colors-icon-default);
+
+  &:hover {
+    color: var(--colors-icon-hover);
+  }
+}
+
+.noCampaignsMessage {
+  padding: var(--spacing-large);
+  text-align: center;
+  color: var(--colors-text-secondary);
+}
+
+// Email Builder Section
+.emailBuilderSection {
+  padding: var(--spacing-medium) 0;
+}
+
+.emailBuilderContent {
+  display: flex;
+  gap: var(--spacing-medium);
+  margin-top: var(--spacing-medium);
+  min-height: 600px; // Example height
+}
+
+.templateSidebar, .propertiesPanel {
+  width: 250px;
+  background-color: var(--colors-surface-secondary);
+  border-radius: var(--borders-radius-medium);
+  padding: var(--spacing-medium);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-medium);
+}
+
+.sidebarTitle, .panelTitle {
+  font-size: var(--typography-sizes-body-large);
+  font-weight: var(--typography-font-weight-medium);
+  margin: 0 0 var(--spacing-small) 0;
+}
+
+.elementsList, .templateList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-small);
+}
+
+.elementItem, .templateItem {
+  padding: var(--spacing-small);
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-small);
+  cursor: grab;
+  text-align: center;
+  font-size: var(--typography-sizes-body-small);
+  border: 1px solid var(--colors-border-subtle);
+
+  &:hover {
+    background-color: var(--colors-surface-hover);
+  }
+}
+
+.emailCanvas {
+  flex-grow: 1;
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-medium);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed var(--colors-border-neutral);
+}
+
+.canvasPlaceholder {
+  text-align: center;
+  color: var(--colors-text-secondary);
+}
+.placeholderContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-small);
+}
+
+.placeholderIcon {
+  font-size: 48px; // Example size
+}
+
+.propertiesContent {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.propertiesPlaceholder {
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-sizes-body-small);
+  text-align: center;
+}
+
+.emailBuilderFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-small);
+  margin-top: var(--spacing-medium);
+  padding-top: var(--spacing-medium);
+  border-top: 1px solid var(--colors-border-neutral);
+}
+
+// Analytics Section
+.analyticsSection {
+  padding: var(--spacing-medium) 0;
+}
+
+.dateSelector {
+  .periodSelector {
+    padding: var(--spacing-xs) var(--spacing-small);
+    border-radius: var(--borders-radius-small);
+    border: 1px solid var(--colors-border-neutral);
+  }
+}
+
+.analyticsOverview {
+  margin-bottom: var(--spacing-large);
+}
+
+.kpiCards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-medium);
+}
+
+.kpiCard {
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-medium);
+  padding: var(--spacing-medium);
+  box-shadow: var(--effects-shadows-small);
+}
+
+.kpiTitle {
+  font-size: var(--typography-sizes-body-default);
+  font-weight: var(--typography-font-weight-medium);
+  color: var(--colors-text-secondary);
+  margin: 0 0 var(--spacing-xs) 0;
+}
+
+.kpiValue {
+  font-size: var(--typography-sizes-heading-h4);
+  font-weight: var(--typography-font-weight-bold);
+  margin-bottom: var(--spacing-xxs);
+}
+
+.kpiChange {
+  font-size: var(--typography-sizes-body-small);
+}
+
+.chartsSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-medium);
+  margin-bottom: var(--spacing-large);
+}
+
+.chartContainer {
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-medium);
+  padding: var(--spacing-medium);
+  box-shadow: var(--effects-shadows-small);
+  min-height: 300px; // Example height
+  display: flex;
+  flex-direction: column;
+}
+
+.chartTitle {
+  font-size: var(--typography-sizes-body-large);
+  font-weight: var(--typography-font-weight-medium);
+  margin: 0 0 var(--spacing-medium) 0;
+}
+
+.chartPlaceholder {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--colors-surface-secondary);
+  border-radius: var(--borders-radius-small);
+  color: var(--colors-text-secondary);
+}
+
+.placeholderText {
+  font-size: var(--typography-sizes-body-small);
+}
+
+.reportSection {
+  margin-bottom: var(--spacing-large);
+}
+
+// Subscribers Section
+.subscribersSection {
+  padding: var(--spacing-medium) 0;
+}
+
+.subscriberActions {
+  display: flex;
+  gap: var(--spacing-small);
+}
+
+.subscriberStats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-medium);
+  margin-bottom: var(--spacing-large);
+}
+
+.statCard {
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-medium);
+  padding: var(--spacing-medium);
+  box-shadow: var(--effects-shadows-small);
+}
+
+.statTitle {
+  font-size: var(--typography-sizes-body-default);
+  font-weight: var(--typography-font-weight-medium);
+  color: var(--colors-text-secondary);
+  margin: 0 0 var(--spacing-xs) 0;
+}
+
+.statValue {
+  font-size: var(--typography-sizes-heading-h4);
+  font-weight: var(--typography-font-weight-bold);
+}
+
+.subscriberLists, .segmentsSection {
+  margin-bottom: var(--spacing-large);
+}
+
+.segmentsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-medium);
+}
+
+.segmentCard {
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-medium);
+  padding: var(--spacing-medium);
+  box-shadow: var(--effects-shadows-small);
+}
+
+.segmentName {
+  font-size: var(--typography-sizes-body-large);
+  font-weight: var(--typography-font-weight-medium);
+  margin: 0 0 var(--spacing-xs) 0;
+}
+
+.segmentDescription {
+  font-size: var(--typography-sizes-body-small);
+  color: var(--colors-text-secondary);
+  margin-bottom: var(--spacing-small);
+}
+
+.segmentCount {
+  font-size: var(--typography-sizes-body-small);
+  font-weight: var(--typography-font-weight-medium);
+}

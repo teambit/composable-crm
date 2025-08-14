@@ -1,0 +1,30 @@
+---
+description: A contacts page component for managing contacts in the CRM application.
+labels: ['contacts', 'page', 'crm']
+---
+
+The `Contacts` component provides a user interface for managing contacts in a CRM application. It includes features such as searching, filtering, and toggling between list and grid views.
+
+## Basic Usage
+
+The component can be used to display a list of contacts with a search input.
+
+```jsx
+<Contacts />
+```
+## Styled Contacts Page
+The component can be styled using standard CSS properties or custom class names.
+```jsx
+<Contacts
+  className="custom-contacts-page-wrapper"
+  style={{
+    border: '3px dashed var(--colors-primary-default)',
+    padding: 'var(--spacing-small)',
+    backgroundColor: 'var(--colors-surface-tertiary)',
+  }}
+/>
+```
+## Filtering and Searching
+The component allows users to filter contacts by status and tags, and search for contacts by name, email, or company.
+```jsx
+<Contacts />

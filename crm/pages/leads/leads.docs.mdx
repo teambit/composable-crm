@@ -1,0 +1,42 @@
+---
+description: The Leads component displays a list of leads with their status and assignment information.
+labels: ['leads', 'crm', 'page']
+---
+
+## Basic Usage
+
+The `Leads` component can be used to display a list of leads.
+
+```jsx
+<Leads
+  leads={[
+    {
+      id: '1',
+      name: 'Test Lead',
+      email: 'test@example.com',
+      company: 'Test Co',
+      status: 'new',
+      createdAt: '2024-01-01',
+    },
+  ]}
+  title="Current Leads"
+  subtitle="A list of all current leads."
+/>
+```
+## Loading State
+The `Leads` component can display a loading state while leads are being fetched.
+```jsx
+<Leads
+  loading={true}
+  title="Loading Leads"
+  subtitle="Fetching the latest leads..."
+/>
+```
+## Error State
+The `Leads` component can display an error message if there was a problem fetching leads.
+```jsx
+<Leads
+  error="Failed to load leads."
+  title="Error Loading Leads"
+  subtitle="There was a problem fetching the leads. Please try again later."
+/>

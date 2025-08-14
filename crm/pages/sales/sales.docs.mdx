@@ -1,0 +1,79 @@
+---
+description: A sales page component for managing the sales pipeline in the CRM application. Visualize opportunities and track deal progress.
+labels: ['sales', 'page', 'crm']
+---
+
+## Component usage
+
+The `Sales` component provides a comprehensive view of your sales pipeline, displaying opportunities categorized by their stage in the sales process. It also includes key metrics to help you track performance.
+
+### Basic Sales Page
+
+This example demonstrates the basic usage of the `Sales` component with default data.
+
+```jsx
+<Sales />
+```
+### Sales Page with Custom Data
+This example showcases the `Sales` component with custom pipeline stages and opportunities. It also demonstrates how to handle opportunity clicks.
+```jsx
+const customStages = [
+  { id: 'lead', name: 'New Lead', order: 1 },
+  { id: 'contacted', name: 'Initial Contact', order: 2 },
+  { id: 'demo_scheduled', name: 'Demo Scheduled', order: 3 },
+  { id: 'proposal_sent', name: 'Proposal Sent', order: 4 },
+  { id: 'negotiating_deal', name: 'Negotiating', order: 5 },
+  { id: 'closed_won_custom', name: 'Deal Won', order: 6 },
+  { id: 'closed_lost_custom', name: 'Deal Lost', order: 7 },
+];
+const customOpportunities = [
+  {
+    id: 'customOpp1',
+    name: 'Startup Success Package',
+    companyName: 'InnovateNow Solutions',
+    description: 'Comprehensive CRM and sales toolkit for growing startups.',
+    value: 25000,
+    stageId: 'demo_scheduled',
+    probability: 60,
+    closingDate: new Date(Date.now() + 20 * 24 * 60 * 60 * 1000).toISOString(), // Approx 20 days from now
+    ownerId: 'userX',
+  },
+  {
+    id: 'customOpp2',
+    name: 'Enterprise Marketing Automation',
+    companyName: 'MarketLeads Inc.',
+    description: 'Full-scale marketing automation platform integration.',
+    value: 75000,
+    stageId: 'proposal_sent',
+    probability: 75,
+    closingDate: new Date(Date.now() + 10 * 24 * 60 * 60 * 1000).toISOString(), // Approx 10 days from now
+    ownerId: 'userY',
+  },
+];
+<Sales
+  stages={customStages}
+  opportunities={customOpportunities}
+  onOpportunityClick={(opportunityId) => {
+    // eslint-disable-next-line no-console
+    console.log(`Sales Page: Opportunity clicked: ${opportunityId}`);
+    alert(`Sales Page: Opportunity clicked: ${opportunityId}`);
+  }}
+/>
+```
+### Sales Page with Empty Pipeline
+This example demonstrates the `Sales` component when there are no opportunities available.
+```jsx
+const stagesForEmptyPipeline = [
+  { id: 'empty_new', name: 'New', order: 1 },
+  { id: 'empty_qualify', name: 'Qualifying', order: 2 },
+  { id: 'empty_present', name: 'Presenting Offer', order: 3 },
+  { id: 'empty_close', name: 'Closing', order: 4 },
+];
+<Sales
+  stages={stagesForEmptyPipeline}
+  opportunities={[]}
+  onOpportunityClick={(opportunityId) => {
+    // eslint-disable-next-line no-console
+    console.log(`Sales Page (Empty): Opportunity clicked: ${opportunityId}`);
+  }}
+/>

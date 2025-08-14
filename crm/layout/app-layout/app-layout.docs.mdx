@@ -1,0 +1,73 @@
+---
+description: Provides a consistent layout for CRM applications, featuring a sidebar for navigation and a main content area.
+labels: ['app-layout', 'layout', 'crm', 'sidebar', 'navigation']
+---
+
+The `AppLayout` component offers a structured application layout, ideal for CRM platforms. It includes a sidebar for navigation and a main content area to display information.
+
+## Basic Usage
+
+This example demonstrates the basic structure of the `AppLayout` component, showcasing the sidebar and main content area.
+
+```jsx
+<AppLayout
+  page={{ title: 'Dashboard' }}
+>
+  <div>Main content goes here</div>
+</AppLayout>
+```
+## Dashboard Example
+This example shows a dashboard view within the `AppLayout`, complete with a title and descriptive content.
+```jsx
+<AppLayout
+  page={{
+    title: 'CRM Dashboard',
+    description: 'Overview of your CRM activities and metrics.',
+    breadcrumbs: [{ label: 'Dashboard' }],
+  }}
+>
+  <div>
+    <h2>Dashboard Overview</h2>
+    <p>Welcome to your CRM dashboard.</p>
+  </div>
+</AppLayout>
+```
+## Settings Page with Sections
+Showcases the `AppLayout` being used to create a settings page, making use of the `sections` prop for tabbed navigation within the sidebar.
+```jsx
+<AppLayout
+  page={{
+    title: 'CRM Settings',
+    description: 'Configure application settings, user roles, and integrations.',
+    breadcrumbs: [
+      { label: 'Dashboard', path: '/dashboard' },
+      { label: 'Settings' },
+    ],
+    sections: [
+      {
+        id: 'profile',
+        label: 'Profile',
+        icon: <span>👤</span>,
+        content: (
+          <div>
+            <h3>User Profile Settings</h3>
+            <p>Update your personal information.</p>
+          </div>
+        ),
+      },
+      {
+        id: 'application',
+        label: 'Application',
+        icon: <span>🛠️</span>,
+        content: (
+          <div>
+            <h3>Application Preferences</h3>
+            <p>Configure default language and theme.</p>
+          </div>
+        ),
+      },
+    ],
+  }}
+>
+  {/* Content is handled by the sections prop in PageLayout */}
+</AppLayout>

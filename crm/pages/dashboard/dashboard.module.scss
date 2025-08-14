@@ -1,0 +1,142 @@
+.dashboard {
+  position: relative;
+  box-sizing: border-box;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-large);
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-medium);
+}
+
+.lastUpdated {
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-sizes-body-small);
+}
+
+.metricsSection {
+  margin-bottom: var(--spacing-large);
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-default);
+}
+
+.metricCard {
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-medium);
+  box-shadow: var(--effects-shadows-small);
+  transition: transform var(--interactions-transitions-duration-fast) var(--interactions-transitions-easing-easeOut);
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--effects-shadows-medium);
+  }
+}
+
+.chartSection {
+  margin-bottom: var(--spacing-large);
+}
+
+.mainCharts {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--spacing-default);
+}
+
+.chartCard {
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-medium);
+  padding: var(--spacing-medium);
+  box-shadow: var(--effects-shadows-small);
+}
+
+.cardTitle {
+  margin-bottom: var(--spacing-default);
+  color: var(--colors-text-emphasis);
+}
+
+.chart {
+  width: 100%;
+  height: 300px;
+}
+
+.lowerSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-default);
+  margin-bottom: var(--spacing-large);
+}
+
+.sectionCard {
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-medium);
+  padding: var(--spacing-medium);
+  box-shadow: var(--effects-shadows-small);
+  height: 100%;
+}
+
+.tasksList,
+.meetingsList {
+  height: 300px;
+  overflow-y: auto;
+}
+
+.bottomSection {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--spacing-default);
+}
+
+.activityFeed {
+  height: 400px;
+  overflow-y: auto;
+}
+
+.leadsChart {
+  height: 400px;
+}
+
+@media screen and (max-width: 1280px) {
+  .metricsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .mainCharts {
+    grid-template-columns: 1fr;
+  }
+  
+  .lowerSection,
+  .bottomSection {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .metricsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .chart {
+    height: 250px;
+  }
+  
+  .tasksList,
+  .meetingsList,
+  .activityFeed,
+  .leadsChart {
+    height: 250px;
+  }
+}

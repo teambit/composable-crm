@@ -1,0 +1,35 @@
+---
+description: A dashboard page component for the CRM application.
+labels: ['dashboard', 'page', 'crm']
+---
+
+## Usage
+
+The `Dashboard` component is designed to provide an overview of key CRM data, metrics, and summaries. It is structured using a page layout and is themeable for consistent styling within the CRM application.
+
+## Basic Dashboard
+
+This example demonstrates the basic implementation of the `Dashboard` component within a `MyCrmTheme` and `MemoryRouter`.
+
+```jsx
+<MyCrmTheme>
+  <Dashboard />
+</MyCrmTheme>
+```
+## Dashboard with Custom Styles
+This example shows how to apply custom styles to the `Dashboard` component.
+```jsx
+<MyCrmTheme>
+  <Dashboard style={{ border: '2px solid var(--colors-primary-default)', padding: 'var(--spacing-large)' }} />
+</MyCrmTheme>
+```
+## Dashboard Metrics Overview
+The `Dashboard` component displays various metrics, such as Total Leads, Conversion Rate, Total Customers, and Revenue, providing a quick snapshot of CRM performance.
+```jsx
+<DashboardMetric 
+  title="Total Leads" 
+  value="342" 
+  change="+12%" 
+  period="vs last month" 
+  trend="up"
+/>

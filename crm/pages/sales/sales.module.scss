@@ -1,0 +1,92 @@
+.salesPage {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.header {
+  margin-bottom: var(--spacing-large);
+}
+
+.title {
+  font-size: var(--typography-sizes-heading-h2);
+  font-weight: var(--typography-font-weight-semi-bold);
+  color: var(--colors-text-emphasis);
+  margin: 0 0 var(--spacing-xs) 0;
+}
+
+.description {
+  font-size: var(--typography-sizes-body-large);
+  color: var(--colors-text-secondary);
+  margin: 0;
+  line-height: var(--typography-line-height-base);
+}
+
+.metricsContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-default);
+  margin-bottom: var(--spacing-large);
+}
+
+.metricCard {
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-medium);
+  padding: var(--spacing-default);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: var(--effects-shadows-xs);
+  transition: transform var(--interactions-transitions-duration-medium) var(--interactions-transitions-easing-easeOut);
+  
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--effects-shadows-small);
+  }
+}
+
+.metricValue {
+  font-size: var(--typography-sizes-heading-h3);
+  font-weight: var(--typography-font-weight-bold);
+  color: var(--colors-text-emphasis);
+  margin-bottom: var(--spacing-xs);
+}
+
+.metricLabel {
+  font-size: var(--typography-sizes-body-small);
+  color: var(--colors-text-secondary);
+}
+
+.pipelineContainer {
+  background-color: var(--colors-surface-primary);
+  border-radius: var(--borders-radius-medium);
+  box-shadow: var(--effects-shadows-xs);
+  overflow: hidden;
+  padding: var(--spacing-default);
+  box-sizing: border-box;
+}
+
+.pipeline {
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .metricsContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .metricsContainer {
+    grid-template-columns: 1fr;
+  }
+  
+  .title {
+    font-size: var(--typography-sizes-heading-h3);
+  }
+  
+  .description {
+    font-size: var(--typography-sizes-body-medium);
+  }
+}

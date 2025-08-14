@@ -1,0 +1,88 @@
+---
+description: A component for displaying a list of contacts with details like name, email, and phone number.
+labels: ['contact', 'list', 'crm']
+---
+
+## Basic Contact List
+
+Displays a list of contacts with their basic information in a column layout.
+
+```jsx
+const contacts = [
+  {
+    id: '1',
+    name: 'Alice Wonderland',
+    email: 'alice.wonderland@example.com',
+    phone: '555-0101',
+    company: 'Wonderland Enterprises',
+    position: 'Chief Curiosity Officer',
+    tags: ['VIP', 'Lead'],
+  },
+  {
+    id: '2',
+    name: 'Bob The Builder',
+    email: 'bob.builder@example.com',
+    phone: '555-0102',
+    company: 'BuildIt Right Inc.',
+    position: 'Lead Architect',
+    tags: ['Client', 'Construction'],
+  },
+];
+<ContactList contacts={contacts} title="Contacts" />
+```
+## Contact List in Grid Layout
+Displays contacts in a grid layout, making it suitable for dashboards and overview pages.
+```jsx
+const contacts = [
+  {
+    id: '1',
+    name: 'Alice Wonderland',
+    email: 'alice.wonderland@example.com',
+    phone: '555-0101',
+    company: 'Wonderland Enterprises',
+    position: 'Chief Curiosity Officer',
+    tags: ['VIP', 'Lead'],
+  },
+  {
+    id: '2',
+    name: 'Bob The Builder',
+    email: 'bob.builder@example.com',
+    phone: '555-0102',
+    company: 'BuildIt Right Inc.',
+    position: 'Lead Architect',
+    tags: ['Client', 'Construction'],
+  },
+];
+<ContactList contacts={contacts} title="Contacts" gridLayout />
+```
+## Selectable Contact List
+Allows users to select a contact from the list, triggering an action (e.g., displaying details, navigating to a contact page).
+```jsx
+const contacts = [
+  {
+    id: '1',
+    name: 'Alice Wonderland',
+    email: 'alice.wonderland@example.com',
+    phone: '555-0101',
+    company: 'Wonderland Enterprises',
+    position: 'Chief Curiosity Officer',
+    tags: ['VIP', 'Lead'],
+  },
+  {
+    id: '2',
+    name: 'Bob The Builder',
+    email: 'bob.builder@example.com',
+    phone: '555-0102',
+    company: 'BuildIt Right Inc.',
+    position: 'Lead Architect',
+    tags: ['Client', 'Construction'],
+  },
+];
+function handleContactClick(contact) {
+  alert(`Contact ${contact.name} selected`);
+}
+<ContactList
+  contacts={contacts}
+  title="Contacts"
+  onSelectContact={handleContactClick}
+/>

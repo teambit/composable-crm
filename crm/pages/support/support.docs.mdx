@@ -1,0 +1,40 @@
+---
+description: A support page component for managing customer support tickets and interactions.
+labels: ['support', 'page']
+---
+
+## Basic Usage
+
+This example demonstrates the basic usage of the `Support` component within a `MemoryRouter` and `MyCrmTheme` to simulate a routed environment with the MyCrm design theme applied.
+
+```jsx
+<MemoryRouter>
+  <MyCrmTheme>
+    <Support />
+  </MyCrmTheme>
+</MemoryRouter>
+```
+## Custom Styling
+This example shows how to apply custom styles to the `Support` component using the `className` and `style` props. This allows for flexible adaptation of the component's appearance to fit different contexts or themes.
+```jsx
+<MemoryRouter>
+  <MyCrmTheme>
+    <Support
+      className="custom-support-page-wrapper"
+      style={{
+        border: '2px dashed var(--colors-primary-default)',
+        padding: 'var(--spacing-xs)',
+        backgroundColor: 'var(--colors-surface-tertiary)',
+      }}
+    />
+  </MyCrmTheme>
+</MemoryRouter>
+```
+## Support Page with Mock Data
+This example showcases the `Support` component with mock data to simulate a real-world scenario. It displays a list of support tickets, their statuses, and priorities, as well as search and filter options.
+```jsx
+<MemoryRouter>
+  <MyCrmTheme>
+    <Support />
+  </MyCrmTheme>
+</MemoryRouter>

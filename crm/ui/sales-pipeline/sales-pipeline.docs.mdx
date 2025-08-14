@@ -1,0 +1,86 @@
+---
+description: A component for visualizing sales opportunities across different stages of a sales pipeline.
+labels: ['sales', 'pipeline', 'crm', 'visualization']
+---
+
+## Basic Usage
+
+This example demonstrates the basic usage of the `SalesPipeline` component with default stages and opportunities.
+
+```jsx
+<SalesPipeline />
+```
+## Custom Stages and Opportunities
+This example shows how to customize the `SalesPipeline` by providing your own stages and opportunities.
+```jsx
+const customStages = [
+  { id: 'new', name: 'New Inquiry', order: 1 },
+  { id: 'demo', name: 'Demo Scheduled', order: 2 },
+  { id: 'evaluation', name: 'Evaluation', order: 3 },
+  { id: 'contract_sent', name: 'Contract Sent', order: 4 },
+  { id: 'won', name: 'Won', order: 5 },
+];
+const customOpportunities = [
+  {
+    id: 'opp101',
+    name: 'Enterprise CRM Setup',
+    companyName: 'Innovatech Ltd.',
+    description: 'Full CRM suite for 100+ users, including custom integrations.',
+    value: 75000,
+    stageId: 'demo',
+    probability: 60,
+    closingDate: new Date(Date.now() + 20 * 24 * 60 * 60 * 1000).toISOString(),
+    ownerId: 'userA',
+  },
+  {
+    id: 'opp102',
+    name: 'SMB Marketing Automation',
+    companyName: 'Growth Co.',
+    description: 'Marketing automation tools for small business segment.',
+    value: 22000,
+    stageId: 'new',
+    probability: 30,
+    closingDate: new Date(Date.now() + 40 * 24 * 60 * 60 * 1000).toISOString(),
+    ownerId: 'userB',
+  },
+];
+<SalesPipeline stages={customStages} opportunities={customOpportunities} />
+```
+## Handling Opportunity Clicks
+This example demonstrates how to handle clicks on individual opportunity cards within the `SalesPipeline`.
+```jsx
+const customStages = [
+  { id: 'new', name: 'New Inquiry', order: 1 },
+  { id: 'demo', name: 'Demo Scheduled', order: 2 },
+  { id: 'evaluation', name: 'Evaluation', order: 3 },
+  { id: 'contract_sent', name: 'Contract Sent', order: 4 },
+  { id: 'won', name: 'Won', order: 5 },
+];
+const customOpportunities = [
+  {
+    id: 'opp101',
+    name: 'Enterprise CRM Setup',
+    companyName: 'Innovatech Ltd.',
+    description: 'Full CRM suite for 100+ users, including custom integrations.',
+    value: 75000,
+    stageId: 'demo',
+    probability: 60,
+    closingDate: new Date(Date.now() + 20 * 24 * 60 * 60 * 1000).toISOString(),
+    ownerId: 'userA',
+  },
+  {
+    id: 'opp102',
+    name: 'SMB Marketing Automation',
+    companyName: 'Growth Co.',
+    description: 'Marketing automation tools for small business segment.',
+    value: 22000,
+    stageId: 'new',
+    probability: 30,
+    closingDate: new Date(Date.now() + 40 * 24 * 60 * 60 * 1000).toISOString(),
+    ownerId: 'userB',
+  },
+];
+const handleOpportunityClick = (opportunityId) => {
+  alert(`Opportunity clicked: ${opportunityId}`);
+};
+<SalesPipeline stages={customStages} opportunities={customOpportunities} onOpportunityClick={handleOpportunityClick} />
